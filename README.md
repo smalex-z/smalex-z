@@ -29,4 +29,4 @@ Feel free to leave a star if you find any interesting! Some people care about In
 
 ---
 
-Originally from **Frederick, Maryland**, currently in **Palo Alto**. HMU if you have any questions or love infra! 
+Originally from **Frederick, Maryland**, currently in **Palo Alto**. shoot over an email if you have any questions or just also love infra :)
