@@ -6,7 +6,7 @@
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/smalex-z)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alex.htzheng@gmail.com)
 
-*Software & Network Engineer · SWE @ SpaceX · CS + Statistics @ UCLA · Director of Development @ ACM UCLA*
+*Software Engineer, Infrastructure · SWE @ SpaceX · CS + Statistics @ UCLA · Director of Development @ ACM UCLA*
 </div>
 
 o/
